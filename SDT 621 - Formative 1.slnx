@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="app.manifest" />
+  </Folder>
+  <Project Path="Digital Identity Processor/Digital Identity Processor.csproj" />
+  <Project Path="Question 1/Question 1.csproj" />
+  <Project Path="Question 1B/Emfuleni Municipality Service Management.csproj" />
+  <Project Path="Question 2/Question 2.csproj" />
+  <Project Path="Question 3/Question 3.csproj" />
+</Solution>
