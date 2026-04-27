@@ -1,14 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Globalization;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Xml.Linq;
+
 
 namespace Digital_Identity_Processor
 {
@@ -112,9 +104,6 @@ namespace Digital_Identity_Processor
        private void listView1_SelectedIndexChanged(object sender, EventArgs e)
         {
            
-
-
-
         }
         private void AddToListView(string name)
         {
@@ -123,4 +112,3 @@ namespace Digital_Identity_Processor
         }
     }
 }
-
