@@ -71,7 +71,7 @@ var requestQueue = new Queue<ServiceRequest>();
 var processedList = new List<ServiceRequest>();
 
 
-//  STEP 1 — Capture Residents
+// Capture Residents
 
 PrintHeader("STEP 1: RESIDENT REGISTRATION");
 
@@ -89,11 +89,11 @@ for (int i = 0; i < residentCount; i++)
     double usage = ReadDouble("    Monthly Usage   : ", 0);
 
     residents.Add(new Resident(name, address, accNum, usage));
-    Console.WriteLine("  ✓  Resident added successfully.");
+    Console.WriteLine("   Resident added successfully!");
 }
 
 
-//  STEP 2 — Capture Service Requests
+// Capture Service Requests
 
 PrintHeader("STEP 2: SERVICE REQUEST CAPTURE");
 
@@ -123,7 +123,7 @@ for (int i = 0; i < requestCount; i++)
 }
 
 
-//  STEP 3 — Display Pending Requests
+// Display Pending Requests
 
 PrintHeader("STEP 3: PENDING SERVICE REQUEST QUEUE");
 
@@ -151,7 +151,7 @@ else
 }
 
 
-//  STEP 4 — Interactive Processing
+// Interactive Processing
 
 PrintHeader("STEP 4: INTERACTIVE REQUEST PROCESSING");
 
@@ -194,7 +194,7 @@ while (requestQueue.Count > 0)
     processedList.Add(chosen);
 
     
-    //  STEP 5 — Generate Report
+    // Generate Report
   
     Console.WriteLine();
     manager.GenerateReport(chosen);
@@ -207,7 +207,7 @@ while (requestQueue.Count > 0)
 }
 
 
-//  STEP 6 — Summary
+// Summary
 
 PrintHeader("STEP 6: PROCESSING SUMMARY");
 

@@ -1,7 +1,7 @@
 ﻿using System.Timers;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
-
+// This code implements a simple ATM system that allows users to withdraw money from their account and updates the account balance accordingly. It also displays the transaction status and time.
 void atm()
 {
     Console.WriteLine("---- SIMPLE ATM SYSTEM ----");
@@ -9,9 +9,9 @@ void atm()
     string name = Console.ReadLine();
     Console.WriteLine($"\nWelcome {name}.");
     Console.WriteLine("Enter account balance: ");
-    int balance = Int32.Parse(Console.ReadLine());
+    double balance = Convert.ToDouble(Console.ReadLine());
     Console.WriteLine("Enter an amount to withdraw:");
-    int withdraw = Int32.Parse(Console.ReadLine());
+    double withdraw = Convert.ToDouble(Console.ReadLine());
 
    
 
@@ -19,6 +19,7 @@ void atm()
     accountUpdate(difference);
 
 }
+// This method updates the account balance and displays the transaction status and time.
 void accountUpdate(double dif) { 
     DateTime now = DateTime.Now;
     var time = now.ToString("hh:mm:ss tt");
@@ -32,7 +33,7 @@ void accountUpdate(double dif) {
     }
     else
     {
-        Console.WriteLine("Transanction Unsuccessful!");
+        Console.WriteLine("Transanction Unsuccessful! Insufficient funds.");
         Console.WriteLine("Enter a number to select an option:\n1.Restart System\n2.Quit System");
         int option = Int32.Parse(Console.ReadLine());
         if (option == 1)
@@ -43,4 +44,5 @@ void accountUpdate(double dif) {
         { }
     }
 }
+// Start the ATM system.
 atm();

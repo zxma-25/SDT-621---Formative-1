@@ -28,6 +28,7 @@ namespace Question_3
         {
             string itemName = langInput.Text;
             AddToListView(itemName);
+            langInput.Clear();
         }
         private void AddToListView(string name)
         {
